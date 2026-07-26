@@ -210,6 +210,8 @@ screenshots/ingress.png
 ```
 screenshots/alb.png
 ```
+<img width="960" height="540" alt="Screenshot 2026-07-21 075452" src="https://github.com/user-attachments/assets/bcaacd5b-385c-45df-bd73-0c352784101a" />
+
 
 ---
 
@@ -268,5 +270,3 @@ This allows the AWS ALB Ingress to route API requests correctly.
 - MERN Application Deployment
 
 ---
-
-## ⭐ If you found this project useful, please give it a star!
