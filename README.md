@@ -179,39 +179,9 @@ Used for:
 
 # Screenshots
 
-Add screenshots here after deployment.
+<img width="851" height="469" alt="Screenshot 2026-07-21 075452" src="https://github.com/user-attachments/assets/f898308a-8a62-41ef-a402-b8beedb3ee81" />
 
-## Application
-
-```
-screenshots/app.png
-```
-
-## Pods
-
-```
-screenshots/pods.png
-```
-
-## Services
-
-```
-screenshots/services.png
-```
-
-## Ingress
-
-```
-screenshots/ingress.png
-```
-
-## AWS Load Balancer
-
-```
-screenshots/alb.png
-```
-<img width="960" height="540" alt="Screenshot 2026-07-21 075452" src="https://github.com/user-attachments/assets/bcaacd5b-385c-45df-bd73-0c352784101a" />
-
+<img width="960" height="503" alt="Screenshot 2026-07-21 073236" src="https://github.com/user-attachments/assets/4911be9b-ab1a-4c10-af01-f53554206db0" />
 
 ---
 
